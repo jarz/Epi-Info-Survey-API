@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: jarz/Epi-Info-Workspace
-          ref: 27f3b35e3a3f08f3332820a8907ef99b617bb0bb
+          ref: 148de000f672a104fad2f94b64b95055272411b9
           path: Epi-Info-Workspace
           persist-credentials: false
           clean: false
