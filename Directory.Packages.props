@@ -3,14 +3,59 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
+    <PackageVersion Include="Antlr" Version="3.4.1.9004" />
+    <PackageVersion Include="EPPlus" Version="4.0.5" />
     <PackageVersion Include="EntityFramework" Version="6.5.2" />
+    <PackageVersion Include="bootstrap" Version="3.4.1" />
+    <PackageVersion Include="jQuery" Version="3.7.1" />
+    <PackageVersion Include="jQuery.Validation" Version="1.21.0" />
+    <PackageVersion Include="Microsoft.ApplicationInsights" Version="1.2.3" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.Agent.Intercept" Version="1.2.0" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.DependencyCollector" Version="1.2.3" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.JavaScript" Version="0.15.0-build58334" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.PerfCounterCollector" Version="1.2.3" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.Web" Version="1.2.3" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.WindowsServer" Version="1.2.3" />
+    <PackageVersion Include="Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel" Version="1.2.3" />
+    <PackageVersion Include="Microsoft.AspNet.Identity.Core" Version="2.2.4" />
+    <PackageVersion Include="Microsoft.AspNet.Identity.EntityFramework" Version="2.2.4" />
+    <PackageVersion Include="Microsoft.AspNet.Identity.Owin" Version="2.2.4" />
+    <PackageVersion Include="Microsoft.AspNet.Mvc" Version="5.3.0" />
+    <PackageVersion Include="Microsoft.AspNet.Razor" Version="3.3.0" />
+    <PackageVersion Include="Microsoft.AspNet.Web.Optimization" Version="1.1.3" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi" Version="5.3.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi.Client" Version="6.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.15" />
     <PackageVersion Include="Microsoft.AspNet.WebApi.Core" Version="5.3.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi.HelpPage" Version="5.3.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi.Owin" Version="5.3.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi.WebHost" Version="5.3.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebPages" Version="3.3.0" />
+    <PackageVersion Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform" Version="4.1.0" />
+    <PackageVersion Include="Microsoft.jQuery.Unobtrusive.Validation" Version="3.2.3" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
+    <PackageVersion Include="Microsoft.Owin" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Host.SystemWeb" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Security" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Security.Cookies" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Security.Facebook" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Security.Google" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Security.MicrosoftAccount" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Security.OAuth" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Owin.Security.Twitter" Version="4.2.3" />
+    <PackageVersion Include="Microsoft.Web.Infrastructure" Version="1.0.0.0" />
+    <PackageVersion Include="Modernizr" Version="2.6.2" />
     <PackageVersion Include="NUnit" Version="5.0.0" />
     <PackageVersion Include="NUnit3TestAdapter" Version="6.3.1" />
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageVersion Include="Owin" Version="1.0" />
+    <PackageVersion Include="Respond" Version="1.2.0" />
     <PackageVersion Include="System.Threading.Tasks.Extensions" Version="4.6.3" />
+    <PackageVersion Include="Swashbuckle" Version="5.2.1" />
+    <PackageVersion Include="Swashbuckle.Core" Version="5.5.3" />
+    <PackageVersion Include="Unity" Version="5.8.1" />
+    <PackageVersion Include="WebActivatorEx" Version="2.0" />
+    <PackageVersion Include="WebGrease" Version="1.5.2" />
     <PackageVersion Include="Yarp.ReverseProxy" Version="2.3.0" />
   </ItemGroup>
 </Project>
