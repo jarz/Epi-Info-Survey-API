@@ -76,7 +76,7 @@
     <PackageReference Include="EntityFramework" />
     <PackageReference Include="jQuery" />
     <PackageReference Include="jQuery.Validation" />
-    <PackageReference Include="Microsoft.ApplicationInsights" />
+    <PackageReference Include="Microsoft.ApplicationInsights" VersionOverride="1.2.3" />
     <PackageReference Include="Microsoft.ApplicationInsights.Agent.Intercept" />
     <PackageReference Include="Microsoft.ApplicationInsights.DependencyCollector" />
     <PackageReference Include="Microsoft.ApplicationInsights.JavaScript" />

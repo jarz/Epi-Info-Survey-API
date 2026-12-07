@@ -9,7 +9,8 @@
     <PackageVersion Include="bootstrap" Version="3.4.1" />
     <PackageVersion Include="jQuery" Version="3.7.1" />
     <PackageVersion Include="jQuery.Validation" Version="1.21.0" />
-    <PackageVersion Include="Microsoft.ApplicationInsights" Version="1.2.3" />
+    <!-- Preserve the portable graph at 2.23.0; the classic host overrides to 1.2.3. -->
+    <PackageVersion Include="Microsoft.ApplicationInsights" Version="2.23.0" />
     <PackageVersion Include="Microsoft.ApplicationInsights.Agent.Intercept" Version="1.2.0" />
     <PackageVersion Include="Microsoft.ApplicationInsights.DependencyCollector" Version="1.2.3" />
     <PackageVersion Include="Microsoft.ApplicationInsights.JavaScript" Version="0.15.0-build58334" />
