@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <RestoreLockedMode Condition="'$(CI)' == 'true'">true</RestoreLockedMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="EntityFramework" />
+    <PackageReference Include="Newtonsoft.Json" />
+    <PackageReference Include="Yarp.ReverseProxy" />
+    <ProjectReference Include="..\..\portable\Epi.Web.SurveyAPI.Security\Epi.Web.SurveyAPI.Security.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Epi.Web.SurveyAPI\BLL\*.cs" Exclude="..\..\Epi.Web.SurveyAPI\BLL\SurveyInfo.Upload.cs" Link="Legacy\BLL\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\EF\*.cs" Link="Legacy\EF\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Interfaces\DataInterfaces\*.cs" Exclude="..\..\Epi.Web.SurveyAPI\Interfaces\DataInterfaces\ISurveyDAL.cs" Link="Legacy\Interfaces\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Repository\*.cs" Link="Legacy\Repository\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Models\SurveyAnswerModel.cs" Link="Legacy\Models\SurveyAnswerModel.cs" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Web.Common\BusinessObject\*.cs" Exclude="..\..\Epi.Web.SurveyAPI\Web.Common\BusinessObject\SurveyRequest*.cs" Link="Legacy\BusinessObject\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Web.Common\BusinessRule\BusinessRule.cs;..\..\Epi.Web.SurveyAPI\Web.Common\BusinessRule\ValidationDataType.cs;..\..\Epi.Web.SurveyAPI\Web.Common\BusinessRule\ValidationRecordSourceId.cs" Link="Legacy\BusinessRule\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Web.Common\Criteria\Criteria.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Criteria\OrganizationCriteria.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Criteria\SurveyAnswerCriteria.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Criteria\SurveyInfoCriteria.cs" Link="Legacy\Criteria\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Web.Common\DTO\OrganizationDTO.cs;..\..\Epi.Web.SurveyAPI\Web.Common\DTO\PassCodeDTO.cs;..\..\Epi.Web.SurveyAPI\Web.Common\DTO\PreFilledAnswerDTO.cs;..\..\Epi.Web.SurveyAPI\Web.Common\DTO\SourceTableDTO.cs;..\..\Epi.Web.SurveyAPI\Web.Common\DTO\SurveyAnswerDTO.cs;..\..\Epi.Web.SurveyAPI\Web.Common\DTO\SurveyControlDTO.cs;..\..\Epi.Web.SurveyAPI\Web.Common\DTO\SurveyInfoDTO.cs;..\..\Epi.Web.SurveyAPI\Web.Common\DTO\SurveyPageDTO.cs" Link="Legacy\DTO\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Web.Common\Exception\CustomFaultException.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\Base\*.cs" Link="Legacy\Messages\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Web.Common\Message\OrganizationRequest.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\OrganizationResponse.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\PreFilledAnswerRequest.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\PreFilledAnswerResponse.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\SourceTablesResponse.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\SurveyControlsRequest.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\SurveyControlsResponse.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Message\SurveyInfoRequest.cs" Link="Legacy\Messages\%(Filename)%(Extension)" />
+    <Compile Include="..\..\Epi.Web.SurveyAPI\Web.Common\ObjectMapping\Mapper.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Security\*.cs;..\..\Epi.Web.SurveyAPI\Web.Common\Xml\SurveyResponseXML.cs" Link="Legacy\Shared\%(Filename)%(Extension)" />
+    <EntityDeploy Include="..\..\Epi.Web.SurveyAPI\EF\Epi.Web.Model.edmx" Link="EF\Epi.Web.Model.edmx" />
+  </ItemGroup>
+</Project>

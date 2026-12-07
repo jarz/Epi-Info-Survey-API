@@ -8,7 +8,7 @@ namespace Epi.Web.SurveyAPI.Web.Common.Criteria
     /// Holds criteria for SurveyInfo queries.
     /// </summary>
     [DataContract(Namespace = "http://www.yourcompany.com/types/")]
-    public class SurveyInfoCriteria : Criteria
+    public partial class SurveyInfoCriteria : Criteria
     {
         public SurveyInfoCriteria()
         {
@@ -84,8 +84,6 @@ namespace Epi.Web.SurveyAPI.Web.Common.Criteria
 
        
 
-        [DataMember]
-        public HttpPostedFileBase FileInputStream  { get; set; }
 
     }
 }

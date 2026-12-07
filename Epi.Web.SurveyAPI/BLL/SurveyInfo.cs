@@ -16,7 +16,7 @@ using Epi.Web.SurveyAPI.Web.Common.Security;
 namespace Epi.Web.SurveyAPI.BLL
 {
 
-  public  class SurveyInfo
+  public partial class SurveyInfo
     {
       private Interfaces.DataInterfaces.ISurveyInfoDao SurveyInfoDao;
 
@@ -236,15 +236,6 @@ namespace Epi.Web.SurveyAPI.BLL
             return SurveyControlsResponse;
             }
 
-        public string GetSurveyXml(HttpPostedFileBase NewFile ) {
-            using (var package = new OfficeOpenXml.ExcelPackage(NewFile.InputStream))
-            {
-                OfficeOpenXml.ExcelWorkbook workbook = package.Workbook;
-
-                return   SurveyXml.BuildXml(workbook).ToString();
-            }  
-        
-        }
         private List<Web.Common.DTO.SurveyControlDTO> GetSurveyControls(SurveyInfoBO SurveyInfoBO)
             {
             List<Web.Common.DTO.SurveyControlDTO> List = new List<Web.Common.DTO.SurveyControlDTO>();
