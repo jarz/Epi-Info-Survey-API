@@ -1,0 +1,14 @@
+<Project>
+  <Import Project="..\LegacyFrameworkReferenceVersion.props" />
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="$(LegacyFrameworkReferenceVersion)" />
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net45" Version="$(LegacyFrameworkReferenceVersion)" />
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net451" Version="$(LegacyFrameworkReferenceVersion)" />
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net452" Version="$(LegacyFrameworkReferenceVersion)" />
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net46" Version="$(LegacyFrameworkReferenceVersion)" />
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net461" Version="$(LegacyFrameworkReferenceVersion)" />
+  </ItemGroup>
+</Project>

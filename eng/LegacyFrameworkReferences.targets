@@ -1,0 +1,12 @@
+<Project>
+  <Import Project="$(MSBuildThisFileDirectory)LegacyFrameworkReferenceVersion.props" Condition="'$(LegacyFrameworkReferenceVersion)' == ''" />
+  <PropertyGroup>
+    <_LegacyPackageRoot>$(MSBuildThisFileDirectory)..\scratch\framework-packages\</_LegacyPackageRoot>
+  </PropertyGroup>
+  <Import Project="$(_LegacyPackageRoot)microsoft.netframework.referenceassemblies.net40\$(LegacyFrameworkReferenceVersion)\build\Microsoft.NETFramework.ReferenceAssemblies.net40.targets" />
+  <Import Project="$(_LegacyPackageRoot)microsoft.netframework.referenceassemblies.net45\$(LegacyFrameworkReferenceVersion)\build\Microsoft.NETFramework.ReferenceAssemblies.net45.targets" />
+  <Import Project="$(_LegacyPackageRoot)microsoft.netframework.referenceassemblies.net451\$(LegacyFrameworkReferenceVersion)\build\Microsoft.NETFramework.ReferenceAssemblies.net451.targets" />
+  <Import Project="$(_LegacyPackageRoot)microsoft.netframework.referenceassemblies.net452\$(LegacyFrameworkReferenceVersion)\build\Microsoft.NETFramework.ReferenceAssemblies.net452.targets" />
+  <Import Project="$(_LegacyPackageRoot)microsoft.netframework.referenceassemblies.net46\$(LegacyFrameworkReferenceVersion)\build\Microsoft.NETFramework.ReferenceAssemblies.net46.targets" />
+  <Import Project="$(_LegacyPackageRoot)microsoft.netframework.referenceassemblies.net461\$(LegacyFrameworkReferenceVersion)\build\Microsoft.NETFramework.ReferenceAssemblies.net461.targets" />
+</Project>

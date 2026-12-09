@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <LegacyFrameworkReferenceVersion>1.0.3</LegacyFrameworkReferenceVersion>
+  </PropertyGroup>
+</Project>

@@ -1,6 +1,6 @@
 # Epi Info Survey API
 
-See the [workspace build instructions](https://github.com/jarz/Epi-Info-Workspace/blob/main/BUILDING.md) for Windows prerequisites and local validation commands.
+See the [Survey API CI guide](docs/CI.md) for Windows prerequisites, local validation commands, and hosted CI scope.
 
 Restore packages explicitly before building using a current NuGet/MSBuild toolchain. Restored `packages` directories and the obsolete bundled NuGet executable/targets are not tracked. [NuGet.Config](NuGet.Config) declares the public feed and places `packages.config` restores in the ignored repository `packages` directory. PackageReference uses the global NuGet cache or `NUGET_PACKAGES` when set. Do not add package payloads to Git. Classic web projects retain `packages.config` during the incremental PackageReference migration.
 
@@ -73,7 +73,7 @@ dotnet publish .\Epi.Web.SurveyAPI.Modern\Epi.Web.SurveyAPI.Modern.csproj --conf
 
 The local synthetic HTTPS/LocalDB probe compares selected POST error responses
 and a successful response and database mutation against legacy Web API; see the
-[workspace instructions](https://github.com/jarz/Epi-Info-Workspace/blob/main/BUILDING.md).
+[Survey API CI guide](docs/CI.md).
 It also compares byte-order-mark handling with and without a declared charset;
 quoted charsets and malformed or conflicting byte sequences are forwarded to
 legacy Web API without altering the body.
@@ -92,12 +92,18 @@ It also compares quoted charsets and malformed or mismatched encoded bodies
 against direct legacy requests, including their database effects.
 Incorrect backend pins and host names are rejected; an untrusted ingress
 certificate fails, and HTTP ingress is rejected even with a spoofed forwarded
-header. The workspace's optional `-IncludeModernProxySmoke` runs this test
+header. The optional
+`eng\Invoke-SurveyApiValidation.ps1 -IncludeModernProxySmoke` runs this test
 against a disposable fixture; it does not change production TLS validation or
 machine trust.
 These checks do not establish complete contract parity, deployed behavior, or
 production readiness. In particular, legacy DELETE remains forwarded and has a
 known cross-survey mutation behavior documented in the workspace modernization
-notes. The new pilot CI step has not yet been verified on a hosted runner.
+notes. The workflow runs the portable modern tests; the separate real-IIS
+integration probe remains an opt-in local check.
 
-The fork's [synthetic web workflow](.github/workflows/synthetic-web.yml) runs on pushes, pull requests and manual dispatch. It uses pinned workspace and database revisions to build and exercise unit, LocalDB, HTTPS/OAuth and browser checks on a disposable Windows runner. It does not deploy or validate production hosting.
+The fork's [synthetic web workflow](.github/workflows/synthetic-web.yml) runs
+on pushes, pull requests, and manual dispatch. Its harness and synthetic
+probes are maintained in this repository; Database-Web is checked out at a
+pinned revision as the schema input. It does not deploy or validate
+production hosting.
