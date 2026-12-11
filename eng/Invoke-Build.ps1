@@ -32,8 +32,8 @@ if (-not $SkipRestore -and -not (Test-Path $NuGet)) { throw "NuGet CLI is missin
 
 $solutions = @{
     Desktop = 'Epi-Info-Community-Edition\Epi Info 7.sln'
-    WebSurvey = 'Epi-Info-Web-Survey\Epi Info Web Survey.sln'
-    WebEnter = 'Epi-Info-Web-Enter\Epi Info Web Enter.sln'
+    WebSurvey = 'Epi-Info-Web\WebSurvey\Epi Info Web Survey.sln'
+    WebEnter = 'Epi-Info-Web\WebEnter\Epi Info Web Enter.sln'
     SurveyApi = 'Epi-Info-Survey-API\Epi.Web.SurveyAPI.sln'
     Cloud = 'Epi-Info-Cloud-Contact-Tracing\Cloud Enter\Epi Info Cloud Enter.sln'
     Database = 'Epi-Info-Database-Web\EpiInfo.Database.EIWeb\EpiInfo.Database.EIWeb.sln'

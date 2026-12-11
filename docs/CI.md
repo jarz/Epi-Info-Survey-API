@@ -38,6 +38,10 @@ Pop-Location
 .\eng\Invoke-SurveyApiValidation.ps1 -IncludeBrowserSmoke
 ```
 
+The optional `WebSurvey` and `WebEnter` build targets resolve to
+`Epi-Info-Web\WebSurvey` and `Epi-Info-Web\WebEnter` under `-Root` (by default,
+the parent directory of the Survey API checkout).
+
 `Invoke-SurveyApiValidation.ps1` uses the existing localhost HTTPS binding on
 port 44300 by default; it does not create or alter machine-level bindings.
 `eng\Invoke-SurveyApiCiValidation.ps1` is intentionally restricted to
